@@ -22,3 +22,12 @@ How to run
 - From the repository root, run:
   ```sh
   python game.py
+
+How to run tests
+
+1. run : python3 -m pip install pytest
+2. run:  pytest test_play_game.py -v
+
+or 
+python3 -m pip install pytest-cov
+pytest test_play_game.py --cov=game
